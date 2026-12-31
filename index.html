@@ -3,50 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>42 Shelves: find anything on the shelf</title>
-<meta name="description" content="42 Shelves helps you find grocery items on the shelf. Point your camera at the shelf and it shows you where the item is.">
-<meta property="og:title" content="42 Shelves">
-<meta property="og:description" content="Find grocery items on the shelf, fast. Point your camera and 42 Shelves shows you where it is.">
+<title>42 Shelves: stop hunting, start finding</title>
+<meta name="description" content="Point your phone at the shelf, and 42 Shelves shows you exactly where your item is. The first 500 testers join the Founders Club.">
+<meta property="og:title" content="42 Shelves: stop hunting, start finding">
+<meta property="og:description" content="Point your phone at the shelf, and 42 Shelves shows you exactly where your item is. The first 500 testers join the Founders Club.">
+<meta property="og:image" content="https://42shelves.com/42-shelves-logo.png">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#121c33">
 <link rel="icon" href="42-shelves-icon.png">
 <style>
-  :root { --bg:#f9faf5; --ink:#17201d; --muted:#5d6b66; --line:#d9ded6; --go:#1f9d5c; }
+  :root { --navy:#121c33; --navy2:#1b2948; --yellow:#f6c445; --ink:#121c33; --text:#eef1f7; --muted:#b7c0d3; --green:#22b35e; }
   * { box-sizing:border-box; }
-  html, body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:460px; margin:0 auto; padding:24px 20px 40px; text-align:center; }
-  .logo { display:block; width:240px; max-width:80%; height:auto; margin:4px auto 14px; }
-  h1 { font-size:1.6rem; line-height:1.2; margin:0 0 8px; }
-  .lead { margin:0 0 24px; color:var(--muted); }
-  .card { background:#fff; border:1.5px solid var(--line); border-radius:16px; padding:22px 20px; margin-bottom:18px; }
-  .card h2 { font-size:1.15rem; margin:0 0 6px; }
-  .card p { margin:0 0 14px; color:var(--muted); }
-  .btn { display:block; font-weight:700; font-size:1.05rem; padding:14px; border-radius:12px; background:var(--ink); color:#fff; text-decoration:none; }
-  .btn:focus { outline:3px solid #ffd23f; outline-offset:2px; }
-  .qr { display:block; width:220px; height:auto; margin:18px auto 6px; }
+  html, body { margin:0; background:var(--navy); color:var(--text); font:17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:22px 18px 36px; text-align:center; }
+  .logo-tile { background:#f9faf5; border-radius:24px; padding:14px; margin:0 auto 22px; width:220px; }
+  .logo-tile img { display:block; width:100%; height:auto; }
+  h1 { font-size:2.1rem; line-height:1.1; margin:0 0 10px; letter-spacing:-.5px; }
+  h1 span { color:var(--yellow); }
+  .lead { margin:0 0 22px; color:var(--muted); font-size:1.08rem; }
+  .founders { background:var(--yellow); color:var(--ink); border-radius:16px; padding:16px 18px; margin:0 0 22px; text-align:left; }
+  .founders b { display:block; font-size:1.15rem; margin-bottom:4px; }
+  .btn { display:block; font-weight:800; font-size:1.1rem; padding:16px; border-radius:14px; background:var(--yellow); color:var(--ink); text-decoration:none; box-shadow:0 4px 0 #c99a1f; }
+  .btn:focus, .btn:hover { filter:brightness(1.05); outline:3px solid #fff; outline-offset:2px; }
+  .card { background:var(--navy2); border-radius:18px; padding:20px 18px; margin:0 0 20px; }
+  .card h2 { font-size:1.2rem; margin:0 0 14px; }
+  .steps { list-style:none; margin:0; padding:0; text-align:left; }
+  .steps li { display:flex; gap:14px; align-items:center; margin:0 0 14px; }
+  .steps li:last-child { margin-bottom:0; }
+  .icon { flex:none; width:48px; height:48px; border-radius:14px; background:var(--navy); display:flex; align-items:center; justify-content:center; }
+  .icon svg { width:28px; height:28px; stroke:var(--yellow); fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .steps b { color:#fff; }
+  .info p { margin:0 0 8px; color:var(--muted); }
+  .info p:last-of-type { margin-bottom:18px; }
+  .qr { display:block; width:200px; height:auto; margin:20px auto 6px; border-radius:12px; }
   .small { font-size:.9rem; color:var(--muted); margin:0; }
-  a.text { color:var(--go); font-weight:600; }
-  footer { margin-top:22px; font-size:.85rem; color:var(--muted); }
+  a.text { color:var(--yellow); font-weight:600; }
+  footer { margin-top:8px; font-size:.85rem; color:var(--muted); }
 </style>
 </head>
 <body>
 <main>
-  <img class="logo" src="42-shelves-logo.png" alt="42 Shelves, AI shelf spotter">
-  <h1>Find anything on the shelf, fast</h1>
-  <p class="lead">42 Shelves helps you find grocery items on the shelf. Point your camera at the shelf, and it shows you where the item is.</p>
+  <div class="logo-tile"><img src="42-shelves-logo.png" alt="42 Shelves, AI shelf spotter"></div>
+  <h1>Stop hunting.<br><span>Start finding.</span></h1>
+  <p class="lead">Point your phone at the shelf, and 42 Shelves shows you exactly where your item is.</p>
+
+  <div class="founders">
+    <b>Founders Club</b>
+    The first 500 testers get founder status, free reads, exclusive coupon codes and premium access to the frontier models.
+  </div>
 
   <section class="card">
-    <h2>Be one of the first testers</h2>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span><b>Load your list.</b> Add the items you need.</span></li>
+      <li><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span><b>Point at the aisle.</b> Hold your phone up to the shelf.</span></li>
+      <li><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/><circle cx="12" cy="12" r="3"/></svg></span><span><b>See it marked.</b> Your item lights up on the shelf.</span></li>
+    </ol>
+  </section>
+
+  <section class="card info">
     <p>42 Shelves is in testing on Google Play now. New testers start with 50 free galactic credits.</p>
     <p>It's on Android for now. iPhone folks can sign up for the waitlist.</p>
-    <p><b>Be one of the first 500 testers</b> and get founder status: free reads, exclusive coupon codes and premium access to the frontier models.</p>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeb1CfPCGeohVPfDrZYIFEkaO58SgnsbyxYTGkhfagEzzYUEw/viewform">Sign me up</a>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeb1CfPCGeohVPfDrZYIFEkaO58SgnsbyxYTGkhfagEzzYUEw/viewform">Claim my founder spot</a>
     <img class="qr" src="signup-qr.png" alt="QR code that opens the 42 Shelves tester sign-up form">
     <p class="small">On a computer? Scan this with your phone to sign up.</p>
   </section>
 
-  <section class="card" id="contact">
+  <section class="card">
     <h2>Contact</h2>
-    <p><a class="text" href="mailto:eric@egorwerks.com">eric@egorwerks.com</a></p>
+    <p style="margin:0"><a class="text" href="mailto:eric@egorwerks.com">eric@egorwerks.com</a></p>
   </section>
 
   <footer>42 Shelves is made by <a class="text" href="https://egorwerks.com/">Egor Werks LLC</a> &middot; <a class="text" href="privacy/">Privacy</a> &middot; <a class="text" href="delete/">Delete account</a></footer>
